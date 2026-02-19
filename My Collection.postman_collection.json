@@ -1,0 +1,219 @@
+{
+  "info": {
+    "_postman_id": "cf26d5de-ab27-4b61-9452-bf65f6729cc1",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52207830",
+    "_collection_link": "https://go.postman.co/collection/52207830-cf26d5de-ab27-4b61-9452-bf65f6729cc1?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "DragonBall",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://dragonball-api.com/api/characters/17",
+          "protocol": "https",
+          "host": [
+            "dragonball-api",
+            "com"
+          ],
+          "path": [
+            "api",
+            "characters",
+            "17"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Estados",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Estados",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Estados"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Estado-Alcaldias",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/M%C3%A9xico/Alcaldias",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "M%C3%A9xico",
+            "Alcaldias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Alcaldia-CP",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Estados/9/Alcaldias/5",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Estados",
+            "9",
+            "Alcaldias",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CodigoPostal",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/07140",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "07140"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Asentamiento",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Forestal/Buscar",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Forestal",
+            "Buscar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Aleatorio-CP",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Aleatorio",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Aleatorio"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Aleatorio/Estado",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://utilidades.vmartinez84.xyz/api/CodigosPostales/Estados/14/Aleatorio",
+          "protocol": "https",
+          "host": [
+            "utilidades",
+            "vmartinez84",
+            "xyz"
+          ],
+          "path": [
+            "api",
+            "CodigosPostales",
+            "Estados",
+            "14",
+            "Aleatorio"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
